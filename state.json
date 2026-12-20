@@ -86,7 +86,16 @@
   ],
   "note_queue": [],
   "posted_notes": [],
-  "rejected_writers": [],
+  "rejected_writers": [
+    "https://cloudedjudgement.substack.com",
+    "https://newsletter.pragmaticengineer.com",
+    "https://www.corememory.com",
+    "https://www.upstartsmedia.com",
+    "https://www.libertyrpf.com",
+    "https://www.exponentialview.co",
+    "https://sinocism.com",
+    "https://www.a16z.news"
+  ],
   "last_lanes": [
     "defense",
     "space"
