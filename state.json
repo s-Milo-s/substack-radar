@@ -82,7 +82,10 @@
     "https://investing101.substack.com/p/2026-in-books",
     "https://rationaloptimistsociety.substack.com/p/the-2026-rational-optimist-awards",
     "https://www.defensetechacquisition.com/p/headlines-the-pentagon-presses-ahead",
-    "https://contraryresearch.substack.com/p/anthropics-biotech-ambitions-ai-interpretability"
+    "https://contraryresearch.substack.com/p/anthropics-biotech-ambitions-ai-interpretability",
+    "https://www.generalist.com/p/the-intelligence-chasm",
+    "https://maggiegray.us/p/grading-my-2026-natsec-tech-predictions",
+    "https://www.newcomer.co/p/drug-discovery-startups-aim-to-show"
   ],
   "note_queue": [],
   "posted_notes": [],
@@ -97,8 +100,8 @@
     "https://www.a16z.news"
   ],
   "last_lanes": [
-    "defense",
-    "space"
+    "ai-infra",
+    "startups"
   ],
   "essays": {}
 }
